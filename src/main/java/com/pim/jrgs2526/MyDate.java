@@ -58,6 +58,10 @@ public class MyDate {
     }
 
     public void setYear(int year) {
+         if (!isValidDay(this.day, this.month, year)) {
+            throw new IllegalArgumentException(ERR_INVALID_YEAR);
+        }
+
         this.year = year;
     }
 
