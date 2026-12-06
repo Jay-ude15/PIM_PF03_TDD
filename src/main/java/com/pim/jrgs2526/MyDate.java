@@ -46,6 +46,10 @@ public class MyDate {
     }
 
     public void setMonth(Months month) {
+          if (!isValidDay(this.day, month, this.year)) {
+            throw new IllegalArgumentException(ERR_INVALID_MONTH);
+        }
+
         this.month = month;
     }
 
